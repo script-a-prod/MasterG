@@ -1,0 +1,6 @@
+{
+  "name": "Мастер График",
+  "description": "Приложение для управления графиками мастеров и рабочими зонами",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
